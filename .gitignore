@@ -1,0 +1,13 @@
+*.o
+*.o.cmd
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.scmversion
+.tmp_versions/
+.modules_prepare/
+Module.symvers
+modules.builtin
+modules.order
