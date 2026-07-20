@@ -12,9 +12,9 @@ CONFIG_LOCALVERSION="-devine-machinery"
 
 ## Maintainer
 
-- **Devine Machinery** \<matyxa.belot@gmail.com\>
+- **Devine Machinery** 
 
-## Features (devine-machinery)
+## Features 
 
 - Default cpufreq governor: **schedhorizon**
 - Governor persistence: `CONFIG_DEVINE_GOVERNOR_PERSIST`
